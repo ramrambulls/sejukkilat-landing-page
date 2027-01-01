@@ -2,7 +2,7 @@
 
 Landing page statis (zero-backend, Rp0 biaya hosting) untuk bisnis jasa lokal/home service dengan **kalkulator estimasi biaya real-time**, **diskon otomatis 10% untuk >=3 unit Cuci AC**, pemilihan jadwal kunjungan, dan **order langsung ke WhatsApp**.
 
-- **Live Demo:** https://rama-digital-studio.pages.dev/demos/sejukkilat/
+- **Live Demo:** https://sejukkilat-landing-page.pages.dev
 - **Portfolio Hub:** https://rama-digital-studio.pages.dev
 
 ## Fitur Utama

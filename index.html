@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SejukKilat — Jasa Servis AC &amp; Cuci Sofa Jabodetabek</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@500;600;700;800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./shared/studio-ui.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased pb-24 sm:pb-14 selection:bg-cyan-600 selection:text-white">
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Demo Ribbon -->
+  <div class="bg-[#070B14] text-slate-200 text-xs py-2.5 px-4 border-b border-white/10">
+    <div class="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <span class="inline-flex items-center gap-2">
+        <span class="h-1.5 w-1.5 rounded-full bg-cyan-400" aria-hidden="true"></span>
+        Demo Portofolio — Track 1 (Landing Page + Kalkulator Order WA)
+      </span>
+      <a href="https://rama-digital-studio.pages.dev" class="inline-flex items-center gap-1 font-semibold text-cyan-300 hover:text-cyan-200 transition-colors cursor-pointer">
+        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+        <span>Kembali ke Hub Portofolio</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="bg-white/90 backdrop-blur-md border-b border-slate-200/80 sticky top-0 z-30">
+    <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5">
+        <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-cyan-500 to-sky-700 text-white font-display font-bold shadow-sm">SK</span>
+        <div>
+          <p class="font-display font-bold leading-tight text-slate-900">SejukKilat</p>
+          <p class="text-[11px] font-medium text-slate-500">Servis AC &amp; Home Cleaning</p>
+        </div>
+      </div>
+      <a href="#kalkulator" class="btn-tactile cursor-pointer inline-flex items-center gap-1.5 rounded-xl bg-cyan-600 px-4 py-2.5 text-xs sm:text-sm font-bold text-white shadow-sm shadow-cyan-600/20 hover:bg-cyan-700">
+        <span>Hitung Estimasi</span>
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-slate-950 via-cyan-950 to-sky-900 text-white">
+    <div class="absolute inset-0 bg-dot-grid opacity-35 pointer-events-none" aria-hidden="true"></div>
+    <div class="aurora-blob absolute -top-24 -right-24 h-80 w-80 rounded-full bg-cyan-400/25 blur-3xl pointer-events-none" aria-hidden="true"></div>
+    <div class="aurora-blob-delayed absolute -bottom-24 -left-16 h-72 w-72 rounded-full bg-sky-500/20 blur-3xl pointer-events-none" aria-hidden="true"></div>
+
+    <div class="relative max-w-5xl mx-auto px-4 py-14 sm:py-20 grid md:grid-cols-12 gap-8 items-center">
+      <div class="md:col-span-7">
+        <span data-hero-stagger class="inline-flex items-center gap-2 rounded-full bg-white/10 border border-white/20 backdrop-blur px-3.5 py-1 text-xs font-semibold text-cyan-200 mb-4">
+          <span class="h-2 w-2 rounded-full bg-emerald-400 pulse-dot" aria-hidden="true"></span>
+          Teknisi Berpengalaman &bull; Garansi Dingin 30 Hari
+        </span>
+        <h1 data-hero-stagger class="font-display text-3xl sm:text-5xl font-extrabold leading-[1.12] tracking-tight">
+          AC Kurang Dingin atau Sofa Berdebu?
+          <span class="text-cyan-300">Beres Hari Ini.</span>
+        </h1>
+        <p data-hero-stagger class="mt-4 text-cyan-50/90 text-sm sm:text-base leading-relaxed">
+          Harga transparan di awal, tanpa biaya tersembunyi. Hitung estimasi biaya langsung di halaman ini lalu kirim jadwal ke WhatsApp kami dalam 1 klik.
+        </p>
+        <div data-hero-stagger class="mt-7 flex flex-wrap gap-3">
+          <a href="#kalkulator" class="btn-tactile cursor-pointer inline-flex items-center gap-2 rounded-xl bg-white text-cyan-900 px-5 py-3.5 text-sm font-bold shadow-lg shadow-slate-950/20 hover:bg-cyan-50">
+            <span>Cek Harga &amp; Pesan</span>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a href="#layanan" class="btn-tactile cursor-pointer rounded-xl border border-white/30 bg-white/5 px-5 py-3.5 text-sm font-semibold text-white hover:bg-white/15">
+            Lihat Daftar Harga
+          </a>
+        </div>
+      </div>
+
+      <div data-hero-stagger class="md:col-span-5">
+        <div class="float-gentle bg-white/10 backdrop-blur-md rounded-3xl p-6 border border-white/20 shadow-2xl space-y-4 text-sm">
+          <div class="flex items-center justify-between">
+            <p class="font-display font-bold text-base text-white">Kenapa 1.200+ Rumah Pilih Kami?</p>
+            <span class="rounded-lg bg-emerald-400/20 text-emerald-200 px-2 py-0.5 text-[11px] font-mono-num font-bold">4.9/5</span>
+          </div>
+          <ul class="space-y-3 text-cyan-50/95">
+            <li class="flex items-start gap-2.5">
+              <svg class="w-4 h-4 text-cyan-300 shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span>Teknisi datang tepat waktu (slot Pagi, Siang, atau Sore)</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <svg class="w-4 h-4 text-cyan-300 shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span>Bebas kotor — area kerja ditutup plastik &amp; dibersihkan ulang</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <svg class="w-4 h-4 text-emerald-300 shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span>Promo hemat <strong class="text-white">diskon 10% otomatis</strong> untuk Cuci AC minimal 3 unit</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <svg class="w-4 h-4 text-cyan-300 shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span>Bayar setelah pekerjaan selesai &amp; AC dites dingin</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Price List -->
+  <section id="layanan" class="max-w-5xl mx-auto px-4 py-12">
+    <div data-reveal>
+      <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900">Daftar Layanan &amp; Harga Transparan</h2>
+      <p class="text-sm text-slate-600 mt-1">Berlaku untuk area Jakarta, Depok, Tangerang, dan Bekasi.</p>
+    </div>
+    <div id="service-cards" data-reveal-group class="mt-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+  </section>
+
+  <!-- Interactive Calculator -->
+  <section id="kalkulator" class="max-w-5xl mx-auto px-4 py-4">
+    <div data-reveal class="bg-white rounded-3xl shadow-md shadow-slate-900/5 border border-slate-200/90 p-5 sm:p-8">
+      <div class="flex flex-wrap items-center justify-between gap-3 pb-5 border-b border-slate-100">
+        <div>
+          <h2 class="font-display text-xl sm:text-2xl font-extrabold text-slate-900">Kalkulator Estimasi &amp; Pesan Cepat</h2>
+          <p class="text-sm text-slate-600 mt-1">Pilih jumlah unit, lihat estimasi real-time, lalu klik pesan via WhatsApp.</p>
+        </div>
+        <span class="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 px-3.5 py-1.5 text-xs font-bold">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          Promo: Cuci AC &ge;3 unit Diskon 10%
+        </span>
+      </div>
+
+      <div class="mt-6 grid lg:grid-cols-5 gap-6">
+        <div class="lg:col-span-3 space-y-5">
+          <div id="calculator-rows" class="space-y-3"></div>
+          <div class="pt-5 border-t border-slate-100 grid sm:grid-cols-2 gap-3.5">
+            <div>
+              <label for="customerName" class="block text-xs font-semibold text-slate-700 mb-1.5">Nama Anda</label>
+              <input id="customerName" type="text" placeholder="Contoh: Budi Santoso" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-cyan-600 focus:ring-2 focus:ring-cyan-500/20 focus:outline-none transition" />
+            </div>
+            <div>
+              <label for="scheduleDate" class="block text-xs font-semibold text-slate-700 mb-1.5">Tanggal Kunjungan</label>
+              <input id="scheduleDate" type="date" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-cyan-600 focus:ring-2 focus:ring-cyan-500/20 focus:outline-none transition" />
+            </div>
+            <div>
+              <label for="scheduleSlot" class="block text-xs font-semibold text-slate-700 mb-1.5">Jam Kunjungan</label>
+              <select id="scheduleSlot" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white focus:border-cyan-600 focus:ring-2 focus:ring-cyan-500/20 focus:outline-none transition">
+                <option value="Pagi (09.00-12.00)">Pagi (09.00-12.00)</option>
+                <option value="Siang (13.00-16.00)">Siang (13.00-16.00)</option>
+                <option value="Sore (16.00-19.00)">Sore (16.00-19.00)</option>
+              </select>
+            </div>
+            <div>
+              <label for="address" class="block text-xs font-semibold text-slate-700 mb-1.5">Alamat Singkat / Kecamatan</label>
+              <input id="address" type="text" placeholder="Contoh: Cinere, Depok" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-cyan-600 focus:ring-2 focus:ring-cyan-500/20 focus:outline-none transition" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Quote Summary -->
+        <div class="lg:col-span-2 bg-slate-950 text-white rounded-2xl p-6 border border-slate-800 flex flex-col justify-between shadow-lg">
+          <div>
+            <div class="flex items-center justify-between">
+              <h3 class="font-display font-bold text-lg">Ringkasan Estimasi</h3>
+              <span class="rounded-full bg-cyan-500/20 text-cyan-300 px-2.5 py-0.5 text-[11px] font-semibold">Live</span>
+            </div>
+            <div id="summary-items" class="mt-4 space-y-2.5 text-sm text-slate-200"></div>
+            <div class="mt-5 pt-4 border-t border-white/10 space-y-2 text-sm">
+              <div class="flex justify-between text-slate-400">
+                <span>Subtotal</span>
+                <span id="summary-subtotal" class="font-mono-num">Rp0</span>
+              </div>
+              <div id="discount-row" class="hidden justify-between text-emerald-400 font-semibold">
+                <span>Diskon AC (&ge;3 unit)</span>
+                <span id="summary-discount" class="font-mono-num">-Rp0</span>
+              </div>
+              <div class="flex justify-between items-baseline text-base font-extrabold text-white pt-3 border-t border-white/10">
+                <span>Estimasi Total</span>
+                <span id="summary-total" class="font-mono-num text-2xl text-cyan-300">Rp0</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6">
+            <a id="wa-order-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn-tactile cursor-pointer w-full inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-500 px-4 py-3.5 text-sm font-bold text-slate-950 hover:bg-emerald-400 shadow-lg shadow-emerald-500/20">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              <span>Pesan via WhatsApp Sekarang</span>
+            </a>
+            <p class="mt-2.5 text-[11px] text-slate-400 text-center">Mode demo: nomor WA tujuan disensor (<code>62812-XXXX-XXXX</code>) — klik tombol untuk melihat format pesan otomatis.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="max-w-5xl mx-auto px-4 py-12">
+    <h2 data-reveal class="font-display text-2xl font-extrabold text-slate-900">Ulasan Pelanggan</h2>
+    <div data-reveal-group class="mt-5 grid sm:grid-cols-3 gap-4 text-sm">
+      <div data-reveal-item class="studio-card bg-white rounded-2xl p-5 border border-slate-200">
+        <div class="flex items-center gap-1 text-amber-400" aria-label="Rating 5 dari 5 bintang">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="mt-3 text-slate-700 leading-relaxed">"Cuci 4 AC langsung dapat potongan 10%, teknisinya rapi banget nggak bikin tembok kotor."</p>
+        <p class="mt-4 font-semibold text-xs text-slate-500">Rina &mdash; Bintaro</p>
+      </div>
+      <div data-reveal-item class="studio-card bg-white rounded-2xl p-5 border border-slate-200">
+        <div class="flex items-center gap-1 text-amber-400" aria-label="Rating 5 dari 5 bintang">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="mt-3 text-slate-700 leading-relaxed">"Enak banget ada kalkulator harganya di web, jadi sebelum manggil sudah tahu estimasi biayanya."</p>
+        <p class="mt-4 font-semibold text-xs text-slate-500">Hendra &mdash; Depok</p>
+      </div>
+      <div data-reveal-item class="studio-card bg-white rounded-2xl p-5 border border-slate-200">
+        <div class="flex items-center gap-1 text-amber-400" aria-label="Rating 5 dari 5 bintang">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="mt-3 text-slate-700 leading-relaxed">"Sofa 3 dudukan yang kena tumpahan kopi balik bersih dan wangi. Recommended!"</p>
+        <p class="mt-4 font-semibold text-xs text-slate-500">Dina &mdash; Bekasi</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sticky Mobile Bottom Bar -->
+  <div class="fixed bottom-0 inset-x-0 bg-white/95 backdrop-blur-md border-t border-slate-200 p-3.5 sm:hidden z-40 shadow-[0_-8px_24px_rgba(15,23,42,0.08)]">
+    <div class="flex items-center justify-between gap-3">
+      <div>
+        <p class="text-[11px] font-medium text-slate-500">Estimasi Total</p>
+        <p id="mobile-total" class="font-mono-num text-lg font-extrabold text-cyan-700">Rp0</p>
+      </div>
+      <a id="mobile-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn-tactile cursor-pointer rounded-xl bg-emerald-600 px-5 py-3 text-sm font-bold text-white shadow-sm">
+        Order via WA
+      </a>
+    </div>
+  </div>
+
+  <script type="module">
+    import { formatIDR } from "./shared/wa-utils.js";
+    import { initStudioMotion, pulseValue } from "./shared/motion.js";
+    import {
+      SERVICES,
+      calculateHomeServiceQuote,
+      buildHomeServiceWhatsAppUrl,
+    } from "./calculator.js";
+
+    const state = { cuci_ac: 1, isi_freon: 0, cuci_sofa: 0, cuci_kasur: 0 };
+
+    const serviceCards = document.getElementById("service-cards");
+    const calcRows = document.getElementById("calculator-rows");
+    const summaryItems = document.getElementById("summary-items");
+    const summarySubtotal = document.getElementById("summary-subtotal");
+    const discountRow = document.getElementById("discount-row");
+    const summaryDiscount = document.getElementById("summary-discount");
+    const summaryTotal = document.getElementById("summary-total");
+    const mobileTotal = document.getElementById("mobile-total");
+    const waOrderBtn = document.getElementById("wa-order-btn");
+    const mobileWaBtn = document.getElementById("mobile-wa-btn");
+
+    const nameEl = document.getElementById("customerName");
+    const dateEl = document.getElementById("scheduleDate");
+    const slotEl = document.getElementById("scheduleSlot");
+    const addressEl = document.getElementById("address");
+
+    serviceCards.innerHTML = SERVICES.map(
+      (s) => `
+      <div data-reveal-item class="studio-card bg-white rounded-2xl p-5 border border-slate-200/90 flex flex-col justify-between">
+        <div>
+          <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-cyan-50 text-cyan-700 mb-3">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4"/><path d="m16.2 7.8 2.9-2.9"/><path d="M18 12h4"/><path d="m16.2 16.2 2.9 2.9"/><path d="M12 18v4"/><path d="m4.9 19.1 2.9-2.9"/><path d="M2 12h4"/><path d="m4.9 4.9 2.9 2.9"/></svg>
+          </span>
+          <h3 class="font-display font-bold text-slate-900">${s.name}</h3>
+          <p class="text-xs text-slate-500 mt-1 leading-relaxed">${s.note}</p>
+        </div>
+        <p class="mt-4 pt-3 border-t border-slate-100 font-mono-num text-lg font-extrabold text-cyan-700">${formatIDR(s.price)}<span class="text-xs font-sans font-normal text-slate-500"> / ${s.unit}</span></p>
+      </div>`
+    ).join("");
+
+    calcRows.innerHTML = SERVICES.map(
+      (s) => `
+      <div class="flex items-center justify-between gap-3 rounded-2xl border border-slate-200/90 bg-slate-50/50 hover:bg-white hover:border-cyan-200 p-3.5 transition-colors">
+        <div class="min-w-0">
+          <p class="font-semibold text-sm text-slate-900">${s.name}</p>
+          <p class="font-mono-num text-xs text-slate-500 mt-0.5">${formatIDR(s.price)} / ${s.unit}</p>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <button type="button" aria-label="Kurangi ${s.name}" data-action="dec" data-id="${s.id}" class="btn-tactile cursor-pointer h-10 w-10 rounded-xl border border-slate-300 bg-white font-bold text-slate-700 hover:bg-slate-100">&minus;</button>
+          <span id="qty-${s.id}" class="w-8 text-center font-mono-num text-sm font-bold">${state[s.id]}</span>
+          <button type="button" aria-label="Tambah ${s.name}" data-action="inc" data-id="${s.id}" class="btn-tactile cursor-pointer h-10 w-10 rounded-xl bg-cyan-600 font-bold text-white hover:bg-cyan-700 shadow-sm">+</button>
+        </div>
+      </div>`
+    ).join("");
+
+    let lastTotal = null;
+    function render() {
+      for (const s of SERVICES) {
+        const el = document.getElementById(`qty-${s.id}`);
+        if (el) el.textContent = String(state[s.id]);
+      }
+
+      const quote = calculateHomeServiceQuote(state);
+      if (quote.items.length === 0) {
+        summaryItems.innerHTML = '<p class="text-slate-400 text-xs">Belum ada layanan dipilih. Klik + untuk menghitung biaya.</p>';
+      } else {
+        summaryItems.innerHTML = quote.items
+          .map(
+            (i) => `<div class="flex justify-between gap-2"><span>${i.name} &times;${i.qty}</span><span class="font-mono-num font-semibold text-white">${formatIDR(i.subtotal)}</span></div>`
+          )
+          .join("");
+      }
+
+      summarySubtotal.textContent = formatIDR(quote.subtotal);
+      if (quote.discount > 0) {
+        discountRow.classList.remove("hidden");
+        discountRow.classList.add("flex");
+        summaryDiscount.textContent = `-${formatIDR(quote.discount)}`;
+      } else {
+        discountRow.classList.add("hidden");
+        discountRow.classList.remove("flex");
+      }
+
+      const totalFmt = formatIDR(quote.total);
+      summaryTotal.textContent = totalFmt;
+      mobileTotal.textContent = totalFmt;
+      if (lastTotal !== null && lastTotal !== quote.total) {
+        pulseValue(summaryTotal);
+        pulseValue(mobileTotal);
+      }
+      lastTotal = quote.total;
+
+      const waUrl = buildHomeServiceWhatsAppUrl({
+        quantities: state,
+        customerName: nameEl.value,
+        address: addressEl.value,
+        scheduleDate: dateEl.value,
+        scheduleSlot: slotEl.value,
+      });
+      waOrderBtn.href = waUrl;
+      mobileWaBtn.href = waUrl;
+    }
+
+    calcRows.addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-id]");
+      if (!btn) return;
+      const id = btn.dataset.id;
+      const delta = btn.dataset.action === "inc" ? 1 : -1;
+      state[id] = Math.max(0, Math.min(50, (state[id] || 0) + delta));
+      render();
+    });
+
+    [nameEl, dateEl, slotEl, addressEl].forEach((el) => {
+      el.addEventListener("input", render);
+      el.addEventListener("change", render);
+    });
+    render();
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", initStudioMotion, { once: true });
+    } else {
+      initStudioMotion();
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,223 @@
+/* Rama Digital Studio — Shared UI Design Tokens & Motion Primitives */
+:root {
+  --color-primary: #2563eb;
+  --color-secondary: #7c3aed;
+  --color-accent: #10b981;
+  --color-bg: #f8fafc;
+  --color-surface: #ffffff;
+  --color-ink: #0f172a;
+  --color-muted: #475569;
+  --color-border: #e2e8f0;
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-body: "Work Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-ink);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Scroll reading progress bar (compositor-only transform) */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  transform-origin: left center;
+  transform: scaleX(0);
+  background: linear-gradient(90deg, #38bdf8, #6366f1, #10b981);
+  z-index: 60;
+  pointer-events: none;
+}
+
+/* Subtle dot-grid architectural texture */
+.bg-dot-grid {
+  background-image: radial-gradient(rgba(148, 163, 184, 0.22) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.bg-dot-grid-light {
+  background-image: radial-gradient(rgba(15, 23, 42, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Aurora Hero Blobs */
+@keyframes auroraFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(18px, -16px, 0) scale(1.06);
+  }
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0);
+  }
+}
+
+@keyframes pulseSoft {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.65;
+    transform: scale(1.18);
+  }
+}
+
+.aurora-blob {
+  animation: auroraFloat 11s ease-in-out infinite;
+  will-change: transform;
+}
+
+.aurora-blob-delayed {
+  animation: auroraFloat 14s ease-in-out -4s infinite;
+  will-change: transform;
+}
+
+.float-gentle {
+  animation: floatGentle 5.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+.float-gentle-delayed {
+  animation: floatGentle 6.5s ease-in-out -2.5s infinite;
+  will-change: transform;
+}
+
+.pulse-dot {
+  animation: pulseSoft 2.4s ease-in-out infinite;
+}
+
+/* Premium Interactive Card Elevation */
+.studio-card {
+  transition: transform 260ms var(--ease-out-expo),
+              box-shadow 260ms var(--ease-out-expo),
+              border-color 220ms ease;
+}
+
+.studio-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.12), 0 8px 16px -8px rgba(37, 99, 235, 0.08);
+}
+
+/* Tactile Buttons */
+.btn-tactile {
+  transition: transform 180ms var(--ease-out-expo),
+              box-shadow 200ms ease,
+              background-color 180ms ease,
+              border-color 180ms ease;
+}
+
+.btn-tactile:hover {
+  transform: translateY(-1px);
+}
+
+.btn-tactile:active {
+  transform: translateY(0) scale(0.98);
+}
+
+/* Progressive scroll-reveal classes (JS adds .motion-ready on html so content is never invisible without JS) */
+.motion-ready [data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 18px, 0);
+  transition: opacity 520ms var(--ease-out-expo), transform 520ms var(--ease-out-expo);
+}
+
+.motion-ready [data-reveal].is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Value Pop Feedback for Live Calculators & KPIs */
+@keyframes valuePop {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.07); }
+  100% { transform: scale(1); }
+}
+
+.pop-update {
+  animation: valuePop 240ms var(--ease-spring);
+}
+
+/* Smooth Accordion */
+.accordion-content {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 280ms var(--ease-out-expo);
+}
+
+.accordion-item[data-open="true"] .accordion-content {
+  grid-template-rows: 1fr;
+}
+
+.accordion-inner {
+  overflow: hidden;
+}
+
+.accordion-chevron {
+  transition: transform 240ms var(--ease-out-expo);
+}
+
+.accordion-item[data-open="true"] .accordion-chevron {
+  transform: rotate(180deg);
+}
+
+/* Accessible Keyboard Focus Rings */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Strict Reduced-Motion Respect */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .aurora-blob,
+  .aurora-blob-delayed,
+  .float-gentle,
+  .float-gentle-delayed,
+  .pulse-dot,
+  .pop-update {
+    animation: none !important;
+  }
+  .studio-card,
+  .btn-tactile,
+  .motion-ready [data-reveal],
+  .accordion-content,
+  .accordion-chevron {
+    transition: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}
